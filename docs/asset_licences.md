@@ -34,3 +34,10 @@
 | raid_boss.ogg | Boss Battle Theme (Battle RPG Theme Var), Cleyton Kauffman | https://opengameart.org/content/boss-battle-theme | CC0 | 114 s | 2026-12-14 |
 | gameover.ogg | Sad game over, Emma_MA | https://opengameart.org/content/sad-game-over | CC0 | 19 s | 2026-12-14 |
 | victory.ogg | Victory Fanfare Short, cynicmusic (file Heavy_ConceptB) | https://opengameart.org/content/victory-fanfare-short | CC0 | 11.8 s | 2026-12-14 |
+
+## Showcase trailer (media/nightfall_trailer.mp4, 2026-12-24)
+| Name | Source | Licence |
+|---|---|---|
+| "Übermensch (Main Menu)" by CleytonKauffman (trailer music) | https://opengameart.org/content/epic-main-menu-theme-loop | CC0 |
+| Game sound effects by qubodup, rubberduck, Kenney and artisticdude | https://opengameart.org/content/impact, https://opengameart.org/content/punch, https://opengameart.org/content/80-cc0-rpg-sfx, https://opengameart.org/content/50-rpg-sound-effects, https://opengameart.org/content/rpg-sound-pack | CC0 |
+| Base characters, outfits and animation libraries by Quaternius (used in the 3D builds) | https://quaternius.com | CC0 |
