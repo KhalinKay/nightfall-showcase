@@ -63,6 +63,14 @@ Up to three players online, with bots in any empty seat. Skills are made to stac
 
 Later builds moved to a storybook look. Each place is one painted image projected onto the ground under a fixed camera, with real 3D only for the things that move. Between the boss fights are short arcade rides, each with its own rules.
 
+**The Chess Bridge.** Hop across before the squares drop into the sea, and stay out of the wyrm's shadow.
+
+<img src="media/worlds/chess_bridge.webp" width="100%" alt="The hero hops across a crumbling chessboard bridge over bright turquoise sea while a flying creature's shadow sweeps past">
+
+**The Drowned Bell.** A flat painting that plays like a 3D arena: a frost giant leans over the cliff, and you bat the ice back in its face.
+
+<img src="media/worlds/drowned_bell.webp" width="100%" alt="A giant frost troll leans over a painted clifftop arena while ice pillars burst from the ground around the hero">
+
 <table>
 <tr>
 <td width="50%"><img src="media/worlds/sea_cave.jpg" alt="Maura attacks in a torch-lit sea cave full of salvaged treasure"><br><b>The Sea Cave.</b> Maura guards what she stole from the drowned.</td>
@@ -73,12 +81,12 @@ Later builds moved to a storybook look. Each place is one painted image projecte
 <td><img src="media/worlds/lamp_room.jpg" alt="The Keeper sweeps a lighthouse beam across a dark round room"><br><b>The Lamp Room.</b> When the light turns red, freeze.</td>
 </tr>
 <tr>
-<td><img src="media/worlds/puppet_cart.jpg" alt="The hero is thrown from a mine cart toward a striped circus tent"><br><b>The Puppet Cart.</b> A runaway ride over broken track.</td>
+<td><img src="media/worlds/lantern_maze.webp" alt="The hero runs through a lantern-lit hedge maze chased by four glowing ghosts"><br><b>The Lantern Maze.</b> Gather every wisp. Grab a bright orb and hunt the ghosts back.</td>
 <td><img src="media/worlds/ghost_train.jpg" alt="A ghost and a cut-out girl with a balloon pop up in a carnival tunnel"><br><b>The Ghost Train.</b> Shoot the ghosts, spare the folk.</td>
 </tr>
 <tr>
 <td><img src="media/worlds/chess_hall.jpg" alt="The Black King sits at the head of a giant chessboard with red danger squares"><br><b>The Chess Hall.</b> Lure the Black King onto a red square.</td>
-<td><img src="media/worlds/unfinished_tower.jpg" alt="The Mason slams two huge fists onto a tiled rooftop at sunset"><br><b>The Unfinished Tower.</b> Find a glowing mark before the Mason strikes.</td>
+<td><img src="media/worlds/frozen_lake.webp" alt="The hero slides across a frozen lake under the northern lights, trailing a chain of wisps"><br><b>The Frozen Lake.</b> Lead the wisps home, and never cross your own trail.</td>
 </tr>
 </table>
 
@@ -88,6 +96,6 @@ How the maps are made: [painted-plate map techniques](docs/painted_plate_map_tec
 
 Nightfall is an archived, unfinished prototype, made between 20 November and 14 December 2026. This page is a showcase; the source is private and there is no public build.
 
-- **Footage:** everything here was captured in the engine. The 3D fights are staged trailer shots from November with the HUD hidden. The painted worlds are test captures from December.
+- **Footage:** everything here was captured in the engine. The 3D fights are staged trailer shots from November with the HUD hidden. The painted worlds are captured from the December test builds, some with a bot at the controls.
 - **Art:** painted scenes are AI-assisted, and some models were AI-generated (TripoSG).
 - **Credits:** third-party assets and music are listed in [asset licences](docs/asset_licences.md).
