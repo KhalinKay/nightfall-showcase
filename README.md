@@ -6,9 +6,9 @@
 
 A three-player co-op action RPG prototype, built in Godot 4.7.
 
-<a href="media/nightfall_trailer.mp4"><img src="media/banner.webp" width="100%" alt="Four quick cuts: a violet supernova, a greatsword swing, a fight around a black hole on a sea bridge, and a giant bell crushing a boss"></a>
+<a href="https://cdn.jsdelivr.net/gh/KhalinKay/nightfall-showcase@master/media/nightfall_trailer.mp4"><img src="media/banner.webp" width="100%" alt="Four quick cuts: a violet supernova, a greatsword swing, a fight around a black hole on a sea bridge, and a giant bell crushing a boss"></a>
 
-**[▶ Watch the 40-second trailer, with sound](media/nightfall_trailer.mp4)**
+**[▶ Watch the 40-second trailer, with sound](https://cdn.jsdelivr.net/gh/KhalinKay/nightfall-showcase@master/media/nightfall_trailer.mp4)**
 
 </div>
 
